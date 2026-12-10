@@ -1,0 +1,19 @@
+MANSION LORE — NETLIFY-READY PACKAGE
+
+This ZIP has index.html, assets/, Lore/, and Story/ directly at its root.
+For a manual Netlify deploy, extract the ZIP and drag the extracted folder
+(contents containing index.html, assets/, Story/, Lore/, and netlify.toml)
+into the Netlify deploy area.
+
+For a Git-connected Netlify site, publish the folder containing this
+index.html. The included netlify.toml sets the publish directory to the
+project root when this folder is the repository root.
+
+DATABASE NOTE
+The website's shared comments, wiki editing, and scene ordering need the
+Supabase functions and permissions. supabase_patch.sql is a non-destructive
+patch for the wiki editor RPC, public comment reading permissions, and the
+scene-reordering RPC. It does not delete existing scenes, sections, accounts,
+or comments. Run it in the Supabase SQL Editor only after confirming that
+this is the intended project. Existing base setup tables/functions must
+already be installed.

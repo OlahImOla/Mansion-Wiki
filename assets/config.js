@@ -10,7 +10,7 @@
    ===================================================================== */
 window.MANSION_CONFIG = {
   SUPABASE_URL: "https://mywgfcbielfksqorusyu.supabase.co",       // e.g. "https://abcdefghijklmnop.supabase.co"
-  SUPABASE_ANON_KEY: "sb_publishable_BwUwCKGxaJA4rDqm9bE2Fg_7sYIykyQ"   // the "anon" (legacy) or "publishable" key
+  SUPABASE_ANON_KEY: "sb_publishable_BwUwCKGxaJA4rDqm9bE2Fg_7sYIykyQ",   // the "anon" (legacy) or "publishable" key
 };
 
 

@@ -9,6 +9,6 @@
    comments are saved only in each visitor's own browser.
    ===================================================================== */
 window.MANSION_CONFIG = {
-  SUPABASE_URL: "https://nazyyatxrdjlkhznfqxm.supabase.co",       // e.g. "https://abcdefghijklmnop.supabase.co"
-  SUPABASE_ANON_KEY: "sb_publishable_GCEXrt2niyvLhvOwcx08_g_p3fQtz6V"   // the "anon" (legacy) or "publishable" key
+  SUPABASE_URL: "https://mywgfcbielfksqorusyu.supabase.co",       // e.g. "https://abcdefghijklmnop.supabase.co"
+  SUPABASE_ANON_KEY: "sb_publishable_BwUwCKGxaJA4rDqm9bE2Fg_7sYIykyQ"   // the "anon" (legacy) or "publishable" key
 };
